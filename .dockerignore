@@ -1,0 +1,18 @@
+# Ignore local secrets, caches, virtualenvs, and large artifacts
+.git
+.env
+.env.*
+!.env.example
+__pycache__
+*.pyc
+.pytest_cache
+backend/.venv
+backend/uploads
+backend/ml_artifacts
+frontend/node_modules
+frontend/dist
+docs
+*.dump
+*.sql.gz
+.vscode
+.DS_Store

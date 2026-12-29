@@ -1,0 +1,7 @@
+{
+  "venvPath": "backend",
+  "venv": ".venv",
+  "include": ["backend/app", "backend/tests", "backend/alembic"],
+  "extraPaths": ["backend"],
+  "pythonVersion": "3.13"
+}
